@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.dark {
+  background: black;
+  color: white;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+}
